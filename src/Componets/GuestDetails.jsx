@@ -1,5 +1,5 @@
 export default function GuestDetails({ guest, onBack }) {
-  if (!guest) return <p>Loading guest details...</p>;
+  if (guest) return <p>Loading guest details...</p>;
 
   return (
     <article className="guest-details">
